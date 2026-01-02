@@ -1,0 +1,132 @@
+@media only screen and (max-width: 1000px) {
+    header h1 {
+        font-size: 2.5vmax;
+    }
+
+    header nav a {
+        font-size: 2vmax;
+    }
+
+    header .container p {
+
+        font-size: 2.4vmax;
+    }
+
+    .container button {
+        font-size: 2vmax;
+    }
+
+    .heading1 {
+        font-size: 5vmax;
+    }
+
+    /* section1 */
+    .hero .container p {
+        font-size: 2.2vmax;
+    }
+
+    .hero .container button {
+        font-size: 2vmax;
+    }
+
+    /* section 2 */
+    .sec2-con2 img {
+        display: none;
+    }
+
+    .sec2-con1 p {
+        margin: 0 9vmax;
+    }
+
+    .cards {
+        flex-direction: column;
+        margin: auto;
+    }
+
+    .cards .card h2 {
+        font-size: 3vmax;
+        font-weight: 800;
+    }
+
+    .cards .card p {
+        font-size: 2vmax;
+        margin: auto;
+        padding: 0 1vmax;
+        width: fit-content;
+    }
+
+    .card .icons {
+        width: 7vmax;
+        height: 6vmax;
+        margin: 0 auto;
+    }
+
+    .card .icons i {
+        font-size: 3vmax;
+        margin: 0 0.8vmax;
+
+    }
+
+    /* section3 */
+    .sec3-cards {
+        flex-direction: column;
+        margin: auto;
+    }
+
+    .sec3-card1,
+    .sec3-card2,
+    .sec3-card3 {
+        margin: 2em 0;
+        width: 70vmax;
+
+    }
+
+    .sec3-card1 h4,
+    .sec3-card2 h4,
+    .sec3-card3 h4 {
+        font-size: 3vmax;
+
+    }
+
+    .sec3-card1 p,
+    .sec3-card2 p,
+    .sec3-card3 p {
+        font-size: 1.6vmax;
+        margin: auto;
+        padding: 0 1vmax;
+        width: fit-content;
+    }
+
+    .sec4-card .p-icon i {
+        font-size: 1vmax;
+        font-weight: 700;
+    }
+
+    /* section5 */
+    .sec5-cards {
+        flex-direction: row;
+    }
+
+    .sec5-card .img-avatar img {
+        width: 18vmax;
+    }
+
+    /* section 6 */
+
+    /* footer */
+    .footer-con {
+        font-size: 1.5vmax;
+    }
+
+    .credit {
+        font-size: 1.8vmax;
+    }
+
+    .sec6-con3 input {
+        height: 3.8vmax;
+    }
+
+    .sec6-con3 button {
+        height: 4vmax;
+    }
+}

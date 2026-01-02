@@ -1,0 +1,69 @@
+@media only screen and (max-width: 400px) {
+    .hero .container p {
+        width: 30vmax;
+    }
+
+    .sec3-card1,
+    .sec3-card2,
+    .sec3-card3 {
+        flex-wrap: nowrap;
+        width: 25vmax;
+        height: 28vmax;
+    }
+
+    .sec4-card p {
+        font-size: 2vmax;
+    }
+
+    .sec5-card .img-avatar img {
+        width: 15vmax;
+
+        margin-top: 1em;
+    }
+
+    .sec5-card i {
+        font-size: 1em;
+    }
+
+    .sec5-card .content h2 {
+        font-size: 1.35vmax;
+        font-weight: 800;
+    }
+
+    .sec5-card .content p {
+        font-size: 1vmax;
+    }
+
+    .sec6-con1 h1 {
+        font-size: 2.8vmax;
+    }
+
+    .sec6-con1 p {
+        font-size: 1.8vmax;
+        width: 40vmax;
+    }
+
+    .sec6-con2 h3 {
+        font-size: 2.5vmax;
+    }
+
+    .sec6-con2 p {
+        font-size: 2.4vmax;
+    }
+
+    .sec6-con3 input {
+        height: 3vmax;
+        width: 20vmax;
+        font-size: 2.4vmax;
+        margin: 1em auto;
+
+    }
+
+    .sec6-con3 button {
+        height: 5.7vmax;
+        width: 20vmax;
+        font-size: 2.8vmax;
+        margin: -0.5em auto;
+
+    }
+}
